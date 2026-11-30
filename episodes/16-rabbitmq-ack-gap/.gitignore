@@ -1,0 +1,17 @@
+# Maven
+target/
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+
+# Local environment
+.env
+*.log
+
+# Records of the pretend card provider and the payment store
+data/
