@@ -24,6 +24,7 @@ Companion code for the **From Dev to Dev** RabbitMQ video course: a course built
 | 14 | [Delayed retries with TTL and dead-lettering](episodes/14-rabbitmq-delayed-retry-ttl/README.md) | A retry queue with a TTL, dead-lettering back to the work queue, delays a retry without a consumer sleeping. |
 | 15 | [Bounded retries: park the message and raise an alert](episodes/15-rabbitmq-bounded-retries-dlq/README.md) | Count the attempts, and when the limit is reached move the message to a dead-letter queue and alert someone. |
 | 16 | [RabbitMQ: The ACK Gap That Duplicates Payments](episodes/16-rabbitmq-ack-gap/README.md) | If a consumer dies after doing the work but before the ack, RabbitMQ redelivers and the work runs twice. |
+| 17 | [Idempotent consumers: make duplicates harmless](episodes/17-rabbitmq-idempotent-consumers/README.md) | Make a repeated delivery harmless by committing a deduplication marker and the business change in the same transaction. |
 
 
 More episodes are added to this repository as they are published. The course covers four blocks: **foundations** (broker, queues, exchanges, routing), **consuming and reliability** (acknowledgements, retries, dead letters), **correctness** (duplicates, idempotency, ordering) and **operations and decisions** (quorum queues, flow control, observability, RabbitMQ versus Kafka), and ends with a closing project that puts them together.
